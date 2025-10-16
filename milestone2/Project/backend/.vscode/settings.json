@@ -1,0 +1,10 @@
+{
+  "python.defaultInterpreterPath": "C:\\Users\\Sakshi Singhania\\Miniconda3\\envs\\mlstack\\python.exe",
+  "python.analysis.extraPaths": [
+    "C:\\Users\\Sakshi Singhania\\Miniconda3\\envs\\mlstack\\Lib\\site-packages"
+  ],
+  "python.analysis.typeCheckingMode": "off",
+  "python.analysis.diagnosticSeverityOverrides": {
+    "reportMissingImports": "none"
+  }
+}
